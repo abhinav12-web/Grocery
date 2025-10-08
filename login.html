@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>Login</h1></header>
+  <main style="text-align:center; padding:2rem;">
+    <form onsubmit="handleLogin(event)">
+      <input type="text" id="login-username" placeholder="Username" required><br><br>
+      <input type="password" id="login-password" placeholder="Password" required><br><br>
+      <button type="submit">Login</button>
+    </form>
+    <p>New user? <a href="signup.html">Sign up here</a></p>
+  </main>
+  <script src="auth.js"></script>
+</body>
+</html>

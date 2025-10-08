@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Grocery Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Fresh Mart</h1>
+    <div class="nav-box">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="category.html?type=fruits">Fruits</a>
+        <a href="category.html?type=vegetables">Vegetables</a>
+        <a href="category.html?type=dairy">Dairy</a>
+        <a href="cart.html">Cart 🛒</a>
+        <a href="login.html" class="login-btn">Login</a>
+      </nav>
+       <!-- ✅ Search Bar -->
+      <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search products...">
+        <button id="search-btn">Search</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="carousel-container">
+  <div class="carousel">
+    <img src="https://picsum.photos/id/1080/1600/400" class="carousel-image active" alt="Fresh fruits" />
+    <img src="https://picsum.photos/id/128/1600/400" class="carousel-image" alt="Fresh vegetables" />
+    <img src="https://picsum.photos/id/292/1600/400" class="carousel-image" alt="Dairy products" />
+  </div>
+  <button class="carousel-btn prev-btn">❮</button>
+  <button class="carousel-btn next-btn">❯</button>
+</div>
+
+
+  <!-- 🛍️ Category Cards -->
+  <main>
+  <h2>Shop by Category</h2>
+  <div class="category-container">
+    <div class="category-card">
+      <img src="assets/fruits.jpg" alt="Fruits">
+      <h3>Fruits</h3>
+      <a href="category.html?type=fruits">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/vegetables.jpg" alt="Vegetables">
+      <h3>Vegetables</h3>
+      <a href="category.html?type=vegetables">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/dairy.jpg" alt="Dairy">
+      <h3>Dairy</h3>
+      <a href="category.html?type=dairy">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/bakery.jpg" alt="Bakery">
+      <h3>Bakery</h3>
+      <a href="category.html?type=bakery">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/beverages.jpg" alt="Beverages">
+      <h3>Beverages</h3>
+      <a href="category.html?type=beverages">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/snacks.jpg" alt="Snacks">
+      <h3>Snacks</h3>
+      <a href="category.html?type=snacks">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/meat.jpg" alt="Meat">
+      <h3>Meat</h3>
+      <a href="category.html?type=meat">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/seafood.jpg" alt="Seafood">
+      <h3>Seafood</h3>
+      <a href="category.html?type=seafood">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/frozen.jpg" alt="Frozen Foods">
+      <h3>Frozen</h3>
+      <a href="category.html?type=frozen">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/grains.jpg" alt="Grains">
+      <h3>Grains</h3>
+      <a href="category.html?type=grains">Shop Now</a>
+    </div>
+    <div class="category-card">
+      <img src="assets/spices.jpg" alt="Spices">
+      <h3>Spices</h3>
+      <a href="category.html?type=spices">Shop Now</a>
+    </div>
+  </div>
+</main>
+
+  <script>
+  const searchInput = document.getElementById('searchInput');
+
+  searchInput.addEventListener('input', function () {
+    const query = searchInput.value.toLowerCase();
+    const products = document.querySelectorAll('.product-card');
+
+    products.forEach(product => {
+      const title = product.querySelector('h3').textContent.toLowerCase();
+      if (title.includes(query)) {
+        product.style.display = 'block';
+      } else {
+        product.style.display = 'none';
+      }
+    });
+  });
+</script>
+
+
+  <script src="script.js"></script>
+  <script src="carousel.js"></script>
+</body>
+</html>

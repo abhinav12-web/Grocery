@@ -1,0 +1,275 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #e0e0e2;
+}
+
+header {
+  background: #43c59e;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+.nav-box {
+  background-color: #afe9f8;
+  padding: 10px 20px;
+  margin: 20px 200px;
+  border-radius: 12px;
+  border-color: #f67055;
+  max-width: 1000px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.nav-box nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.nav-box nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 10px;
+  transition: background-color 0.3s;
+}
+
+.nav-box nav a:hover {
+  background-color: #f0f0f0;
+}
+
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: #14453d;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-btn {
+  background: rgb(240, 237, 236);
+  color: #6755f6;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.carousel-container {
+  position: relative;
+  width: 100%;
+  max-width: auto;
+  margin: auto;
+  overflow: hidden;
+}
+
+.carousel {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel-image {
+  min-width: 100%;
+  height: 400px;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.prev-btn {
+  left: 10px;
+}
+
+.next-btn {
+  right: 10px;
+}
+
+
+.category-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: 2rem auto;
+  max-width: 1100px;
+}
+
+.category-card {
+  border: 1px solid #9b8484;
+  border-radius: 20px;
+  width: 250px;
+  text-align: center;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(116, 2, 255, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+.category-card img {
+  width: 250px;
+  height: 180px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  object-fit: cover;
+}
+
+.category-card h3 {
+  margin: 0.5rem 0;
+}
+
+.category-card a {
+  display: inline-block;
+  margin: 1rem 0;
+  padding: 0.5rem 1rem;
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.category-card a:hover {
+  background-color: #218838;
+}
+
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 15px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.cart-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-info h3 {
+  margin: 0 0 5px;
+}
+
+.cart-info p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.added-msg {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.product-card img {
+  width: 200px;         /* or whatever fixed width you prefer */
+  height: 200px;        /* equal height for square images */
+  object-fit: cover;    /* crops image to fit container */
+  border-radius: 12px;  /* optional: rounded corners */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* optional: for better visuals */
+}
+
+.product-container {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin: 2rem auto;
+  max-width: 1200px;
+}
+
+
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: red;
+  color: white;
+  font-size: 0.8rem;
+  padding: 3px 6px;
+  border-radius: 5px;
+}
+
+.original-price {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 10px;
+}
+
+.discounted-price {
+  color: green;
+  font-weight: bold;
+}
+.filter-section {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filter-section input, .filter-section select {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: right;
+  align-items: right;
+  gap: 10px;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+.search-bar input {
+  width: 70%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.search-bar button {
+  padding: 10px 20px;
+  background-color: #43c59e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: #36a88b;
+}
